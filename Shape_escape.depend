@@ -1,0 +1,265 @@
+# depslib dependency file v1.0
+1739409251 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\main.cpp
+	<tchar.h>
+	<windows.h>
+	<iostream>
+	<string>
+	<cstdlib>
+	<ctime>
+	<cstdio>
+	<vector>
+	"resource.h"
+	"sqlite3.h"
+	"user.h"
+	"globals.h"
+	"tile.h"
+	"level.h"
+	"character.h"
+	"defines.h"
+
+1738626784 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\resources\resource.h
+
+1666732894 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\sqlite3.h
+	<stdarg.h>
+
+1666732894 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\sqlite3.c
+	<vxWorks.h>
+	<pthread.h>
+	"mingw.h"
+	"_mingw.h"
+	<stdarg.h>
+	"config.h"
+	<stdint.h>
+	<inttypes.h>
+	<intrin.h>
+	<cmnintrin.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stddef.h>
+	<TargetConditionals.h>
+	<ctype.h>
+	<time.h>
+	<sys/sysctl.h>
+	<malloc/malloc.h>
+	<libkern/OSAtomic.h>
+	<malloc.h>
+	<pthread.h>
+	"windows.h"
+	<sys/cygwin.h>
+	<errno.h>
+	<process.h>
+	<math.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<unistd.h>
+	<sys/time.h>
+	<errno.h>
+	<sys/mman.h>
+	<sys/ioctl.h>
+	<sys/file.h>
+	<sys/param.h>
+	<semaphore.h>
+	<limits.h>
+	<sys/mount.h>
+	<utime.h>
+	<sys/dcmd_blk.h>
+	<sys/statvfs.h>
+	<dlfcn.h>
+	"sqlite_tcl.h"
+	"tcl.h"
+	"sqlite3rtree.h"
+	<unicode/utypes.h>
+	<unicode/uregex.h>
+	<unicode/ustring.h>
+	<unicode/ucol.h>
+	<unicode/ubrk.h>
+	<unicode/utf16.h>
+	<ctype.h>
+	<math.h>
+
+1739409251 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\user.h
+	<string>
+	<tchar.h>
+	<windows.h>
+	<vector>
+	"sqlite3.h"
+
+1739409251 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\user.cpp
+	"user.h"
+	"globals.h"
+	<iostream>
+
+1739371194 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\globals.h
+
+1739408685 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\main.cpp
+	<tchar.h>
+	<windows.h>
+	<iostream>
+	<string>
+	<cstdlib>
+	<ctime>
+	<cstdio>
+	<vector>
+	"resource.h"
+	"sqlite3.h"
+	"user.h"
+	"globals.h"
+	"tile.h"
+	"level.h"
+	"character.h"
+	"defines.h"
+
+1738626784 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\resource.h
+
+1666732894 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\sqlite3.h
+	<stdarg.h>
+
+1739401030 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\user.h
+	<string>
+	<tchar.h>
+	<windows.h>
+	<vector>
+	"sqlite3.h"
+
+1739371194 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\globals.h
+
+1666732894 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\sqlite3.c
+	<vxWorks.h>
+	<pthread.h>
+	"mingw.h"
+	"_mingw.h"
+	<stdarg.h>
+	"config.h"
+	<stdint.h>
+	<inttypes.h>
+	<intrin.h>
+	<cmnintrin.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<assert.h>
+	<stddef.h>
+	<TargetConditionals.h>
+	<ctype.h>
+	<time.h>
+	<sys/sysctl.h>
+	<malloc/malloc.h>
+	<libkern/OSAtomic.h>
+	<malloc.h>
+	<pthread.h>
+	"windows.h"
+	<sys/cygwin.h>
+	<errno.h>
+	<process.h>
+	<math.h>
+	<sys/types.h>
+	<sys/stat.h>
+	<fcntl.h>
+	<unistd.h>
+	<sys/time.h>
+	<errno.h>
+	<sys/mman.h>
+	<sys/ioctl.h>
+	<sys/file.h>
+	<sys/param.h>
+	<semaphore.h>
+	<limits.h>
+	<sys/mount.h>
+	<utime.h>
+	<sys/dcmd_blk.h>
+	<sys/statvfs.h>
+	<dlfcn.h>
+	"sqlite_tcl.h"
+	"tcl.h"
+	"sqlite3rtree.h"
+	<unicode/utypes.h>
+	<unicode/uregex.h>
+	<unicode/ustring.h>
+	<unicode/ucol.h>
+	<unicode/ubrk.h>
+	<unicode/utf16.h>
+	<ctype.h>
+	<math.h>
+
+1739405341 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\user.cpp
+	"user.h"
+	"globals.h"
+	<iostream>
+
+1738969188 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\character.cpp
+	"character.h"
+	"tile.h"
+
+1738853344 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\character.h
+	<windows.h>
+	"tile.h"
+
+1738856914 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\tile.h
+
+1739395206 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\level.cpp
+	"level.h"
+	"defines.h"
+	<iostream>
+	<tchar.h>
+	<stdio.h>
+
+1739055790 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\level.h
+	"tile.h"
+	"character.h"
+	<windows.h>
+
+1738948738 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\defines.h
+
+1739364753 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\levelmaps.cpp
+	"tile.h"
+	"character.h"
+	<iostream>
+	<vector>
+
+1738948876 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape1\project.rc
+	<windows.h>
+	<commctrl.h>
+	<richedit.h>
+	"defines.h"
+
+1738969188 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\character.cpp
+	"character.h"
+	"tile.h"
+
+1738853344 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\character.h
+	<windows.h>
+	"tile.h"
+
+1738856914 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\tile.h
+
+1739395206 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\level.cpp
+	"level.h"
+	"defines.h"
+	<iostream>
+	<tchar.h>
+	<stdio.h>
+
+1739055790 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\level.h
+	"tile.h"
+	"character.h"
+	<windows.h>
+
+1738948738 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\defines.h
+
+1739364753 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\levelmaps.cpp
+	"tile.h"
+	"character.h"
+	<iostream>
+	<vector>
+
+1738626784 c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\resource.h
+
+1738948876 source:c:\users\pc\documents\7. semestar\projekat-wp\shape_escape\project.rc
+	<windows.h>
+	<commctrl.h>
+	<richedit.h>
+	"defines.h"
+

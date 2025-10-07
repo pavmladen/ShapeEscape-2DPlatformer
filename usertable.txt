@@ -1,0 +1,13 @@
+.open users
+
+CREATE TABLE IF NOT EXISTS user (
+    username TEXT PRIMARY KEY,
+    password TEXT NOT NULL,
+    level1 INTEGER DEFAULT 0,
+    level2 INTEGER DEFAULT -1,
+    level3 INTEGER DEFAULT -1,
+    level4 INTEGER DEFAULT -1,
+    level5 INTEGER DEFAULT -1
+);
+
+INSERT INTO user (username, password) VALUES ('player1', 'mypassword');

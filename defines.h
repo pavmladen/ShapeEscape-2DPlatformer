@@ -1,0 +1,20 @@
+#ifndef DEFINES_H_INCLUDED
+#define DEFINES_H_INCLUDED
+
+#define IDC_STATIC -1
+#define OPEN_GATE_TIMER 1
+#define CLOSE_GATE_TIMER 2
+#define RANDOM_TIMER 3
+#define POWERUP_TIMER 4
+#define SCORE_TIMER 5
+#define SPEED_TIMER 6
+#define TIME_TIMER 7
+#define IDI_ICON 8
+#define ID_PAUSE_BUTTON 9
+#define IDD_LEVEL_PASSED 10
+#define IDD_LEVEL_OVER 11
+
+#define IDC_NEXT_LEVEL 100
+#define IDC_LEVELS 101
+
+#endif // DEFINES_H_INCLUDED
